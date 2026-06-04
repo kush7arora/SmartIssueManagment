@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>assigned_to_cannot_be_empty</fullName>
+    <active>true</active>
+    <description>assigned to cannot be empty for critical issue</description>
+    <errorConditionFormula>AND( ISPICKVAL( priority__c , &apos;Critical&apos;) , ISBLANK( assigned_to__c ) )</errorConditionFormula>
+    <errorDisplayField>assigned_to__c</errorDisplayField>
+    <errorMessage>developer needs to be assigned for critical issues</errorMessage>
+</ValidationRule>

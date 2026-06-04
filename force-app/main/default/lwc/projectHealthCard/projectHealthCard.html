@@ -1,0 +1,57 @@
+<template>
+
+    <div class="dashboard-container">
+
+        <template if:true={projects}>
+
+            <template for:each={projects}
+                      for:item="project">
+
+                <lightning-card
+                    key={project.projectId}
+                    title={project.projectName}>
+
+                    <div class="slds-p-around_medium">
+
+                        <p>
+                            Completion:
+                            {project.completionPercentage}%
+                        </p>
+
+                        <lightning-progress-bar
+                            value={project.completionPercentage}>
+                        </lightning-progress-bar>
+
+                        <br/>
+
+                        <p>
+                            Open Issues:
+                            {project.openIssues}
+                        </p>
+
+                        <p>
+                            Total Issues:
+                            {project.totalIssues}
+                        </p>
+
+                        <p>
+                            Status:
+                            {project.status}
+                        </p>
+
+                        <p class={project.healthClass}>
+                            Health:
+                            {project.healthLabel}
+                        </p>
+
+                    </div>
+
+                </lightning-card>
+
+            </template>
+
+        </template>
+
+    </div>
+
+</template>

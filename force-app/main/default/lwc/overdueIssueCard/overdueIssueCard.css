@@ -1,0 +1,28 @@
+.scroll-container{
+
+    max-height: 350px;
+
+    overflow-y: auto;
+
+    padding-right: 8px;
+}
+
+.issue-box{
+
+    border: 1px solid #d8dde6;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    margin-bottom: 12px;
+
+    background: #fefefe;
+}
+
+.overdue-text{
+
+    color: red;
+
+    font-weight: bold;
+}

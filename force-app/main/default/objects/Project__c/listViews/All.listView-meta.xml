@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>budget__c</columns>
+    <columns>closed_issues__c</columns>
+    <columns>deadline__c</columns>
+    <columns>open_issues__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>OWNER.FIRST_NAME</columns>
+    <columns>OWNER.LAST_NAME</columns>
+    <columns>priority__c</columns>
+    <columns>OBJECT_ID</columns>
+    <columns>start_date__c</columns>
+    <columns>status__c</columns>
+    <columns>total_actual_hour__c</columns>
+    <columns>total_estimated_hour__c</columns>
+    <columns>project_completion_percentage__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

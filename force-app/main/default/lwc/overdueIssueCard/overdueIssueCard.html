@@ -1,0 +1,52 @@
+<template>
+
+    <lightning-card
+        title="Overdue Issues"
+        icon-name="utility:warning">
+
+        <template if:true={issues}>
+            <div class="scroll-container">
+            <div class="slds-p-around_medium">
+
+                <template
+                    for:each={issues}
+                    for:item="issue">
+
+                    <div
+                        key={issue.issueName}
+                        class="issue-box">
+
+                        <p>
+                            <strong>
+                                {issue.issueName}
+                            </strong>
+                        </p>
+
+                        <p>
+                            Priority:
+                            {issue.priority}
+                        </p>
+
+                        <p>
+                            Due Date:
+                            {issue.dueDate}
+                        </p>
+
+                        <p class="overdue-text">
+
+                            {issue.daysOverdue}
+                            days overdue
+
+                        </p>
+
+                    </div>
+
+                </template>
+
+            </div>
+        </div>
+        </template>
+
+    </lightning-card>
+
+</template>
